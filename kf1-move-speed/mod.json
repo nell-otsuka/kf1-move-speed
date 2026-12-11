@@ -1,0 +1,14 @@
+{
+  "id": "kf1-move-speed",
+  "name": "Movement Speed",
+  "version": "1.1.0",
+  "api_version": "2.0",
+  "author": "nell-otsuka",
+  "enhancement": true,
+  "description": "Faster walking, and running while the Run button is held (Shift by default), each with its own speed. Moving, turning and looking start and stop at once, with no build-up or slide (can be turned off). Being slowed still slows you.",
+  "menu": [
+    {"key": "walk_speed", "label": "WALK SPEED", "type": "number", "min": 1, "max": 3, "step": 0.25, "default": 1.5},
+    {"key": "run_speed", "label": "RUN SPEED", "type": "number", "min": 1, "max": 3, "step": 0.25, "default": 2.25},
+    {"key": "instant", "label": "NO DELAY", "type": "toggle", "default": true}
+  ]
+}
